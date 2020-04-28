@@ -28,7 +28,7 @@ Basically, key bind is based on Vim or Vi. Original functions are `highlighted`.
 - `[key1]+[key2]` means typing key1 and key2 with same timing.
 - `,` means `or`.   
 - distinguished between upper and lowercase letters. For example, `a` means `a`, `A` means `Shift+a`.
-<details><summary>Bind List</summary>
+<details><summary>KeyBind</summary>
 
 |Functions|binds|Windows Shortcut Key|
 |---|---|---|
