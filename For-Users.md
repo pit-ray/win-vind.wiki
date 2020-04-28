@@ -39,7 +39,7 @@ Basically, key bind is based on Vim or Vi. If functions dones not exist in Origi
 |Normal Mode|Left+ESC, Right+ESC, Up+Esc, F9|-|
 |Insert Mode|i|-|
 |Visual Mode|v|-|
-|Select All|V|Ctrl+a|
+|`Select All`|V|Ctrl+a|
 |Move Cursor Left|h, Ctrl+h, BkSpace, Left|-|
 |Move Cursor Right|l, Space, Right|-|
 |Move Cursor Up|k, -, gk, Up, Ctrl+p|-|
