@@ -122,13 +122,13 @@ Rules of `kmp` is as following.
  [Xposition]    [Yposition]    [KeyCode]  
 ```  
 `Xposition` and `Yposition` are positive value. Also, Left Upper is (0, 0) and Max value of X means right end, Y does bottom.  
-`KeyCode` is ASCII Code or Original KeyCode.  
+`KeyCode` is ASCII Code or KMPKeyCode.  
 
 It is not supported `Fn` Key. In addition, Locked Key for example, `CapsLock` or `Kana` Key, is sometimes ignored.
 
-<details><summary>KeyCode List</summary>  
+<details><summary>KMPKeyCode List</summary>  
 
-|KeyCode|Means|
+|KMPKeyCode|Means|
 |---|---|
 |IME|unique key at Japanese keyboard in order to convert IME between Japanese and English|
 |Tab|-|
