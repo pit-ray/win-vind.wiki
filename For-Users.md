@@ -88,7 +88,8 @@ Basically, key bind is based on Vim or Vi. If functions dones not exist in Origi
 |Functions|Commands|Windows Shortcut Key|
 |---|---|---|
 |Save Opened File|:w, :w_f, :w_a, :w_c, :up, :wall|Ctrl+s|
-|Close Opened File(Tab)|:cl, :close|Ctrl+F4|
+|Close Opened File(Tab)|:q, :q!, :qa, :qa!|Ctrl+F4|
+|Close Current Window|:cl, :close|Alt+F4|
 |`Switch Window`|:sw, :switch|Alt+Tab|
 |`Maximize Current Window`|:max, :on, :only|Win+Up|
 |`Minimize Current Window`|:min, :hi, :hide|Win+Down|
