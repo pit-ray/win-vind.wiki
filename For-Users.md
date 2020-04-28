@@ -96,7 +96,7 @@ Basically, key bind is based on Vim or Vi. If functions dones not exist in Origi
 |`Snap Current Window to Left (resize half of screen)`|:lsplit|Win+Left|
 |`Snap Current Window to Right (resize half of screen)`|:rsplit|Win+Right|
 |<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#start-command-prompt">`Start Command Prompt`</a>|:sh, :shell|-|
-|<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#start-any-application">`Start Any Application`</a>|!|-|
+|<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#start-any-application">`Start Any Application`</a>|:!|-|
 </details>
 <br>
 <br>
