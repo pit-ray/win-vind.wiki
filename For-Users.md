@@ -1,4 +1,3 @@
-# win-vind For Users
 Thank you for visiting this pages!!!!  
   
 I want to explain how to use `win-vind`.  
