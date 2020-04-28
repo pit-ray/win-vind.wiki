@@ -139,16 +139,12 @@ It is not supported `Fn` Key. In addition, Locked Key for example, `CapsLock` or
 |Up|-|
 |Down|-|
 |BkSpace|`Back Space`|
-|Shift|`Left Shift` or `Right Shift`|
 |LShift|`Left Shift`|
 |RShift|`Right Shift`|
-|Ctrl|`Left Ctrl` or `Right Ctrl`|
 |LCtrl|`Left Ctrl`|
 |RCtrl|`Right Ctrl`|
-|Win|`Left Windows` or `Right Windows`|
 |LWin|`Left Windows`|
 |RWin|`Right Windows`|
-|Alt|`Left Alt` or `Right Alt`|
 |LAlt|`Left Alt`|
 |RAlt|`Right Alt`|
 |NoConvert|unique key at Japanese keyboard in order to cancel convert.|
