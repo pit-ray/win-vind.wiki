@@ -52,8 +52,8 @@ Thank you for visiting this pages!!!!
 |カーソルを下端に移動|G|-|
 |カーソルを水平方向の中央に移動|gm, gM|-|
 |カーソルを垂直方向の中央に移動|M|-|
-|`カーソルをキー配置に従って任意の場所に移動`|f, F|-|
-|`カーソルをアクティブなウィンドウの中心に移動`|t, T|-|
+|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#カーソルをキー配置に従って任意の場所に移動">`カーソルをキー配置に従って任意の場所に移動`</a>|f, F|-|
+|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#カーソルをアクティブなウィンドウの中心に移動">`カーソルをアクティブなウィンドウの中心に移動`</a>|t, T|-|
 |上スクロール|Ctrl+y|-|
 |下スクロール|Ctrl+e|-|
 |上スクロール(ページ半分)|Ctrl+u|-|
@@ -96,8 +96,8 @@ Thank you for visiting this pages!!!!
 |`ウィンドウを最小化`|:min, :hi, :hide|Win+Down|
 |`ウィンドウを画面の左半分にする`|:lsplit|Win+Left|
 |`ウィンドウを画面の左半分にする`|:rsplit|Win+Right|
-|`コマンドプロンプトを起動`|:sh, :shell|-|
-|`任意のアプリを実行`|:!|-|
+|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#コマンドプロンプトを起動">`コマンドプロンプトを起動`</a>|:sh, :shell|-|
+|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#任意のアプリを実行">`任意のアプリを実行`</a>|:!|-|
 </details>
 <br>
 <br>
