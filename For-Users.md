@@ -185,3 +185,15 @@ If you use installer, setting file is created `~/.win-vind/exapp.ini`, use zip, 
 Function is called by typing `!*`. `*` is optional command.      
 It start a registerd application. You can register command to `exapp.ini` with full path.  
 <br>
+
+
+## Options  
+### AutotrackPopup  
+You can enable by right-click on Notify Icon(TaskTray).  
+For example, if popuped `Are you sure you want to move this file to the Recycle Bin?`, it automatically move cursor to popup.  
+<br>  
+
+### DisplayCommand  
+You can enable by right-click on Notify Icon(TaskTray).  
+It make inputed `:` command to display on screen.  
+Configurations relating to its position exist `default.ini`.  
