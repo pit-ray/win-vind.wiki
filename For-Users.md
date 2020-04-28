@@ -143,6 +143,8 @@ It is not supported `Fn` Key. In addition, Locked Key for example, `CapsLock` or
 |LShift|`Left Shift`|
 |RShift|`Right Shift`|
 |Ctrl|`Left Ctrl` or `Right Ctrl`|
+|LCtrl|`Left Ctrl`|
+|RCtrl|`Right Ctrl`|
 |Win|`Left Windows` or `Right Windows`|
 |LWin|`Left Windows`|
 |RWin|`Right Windows`|
