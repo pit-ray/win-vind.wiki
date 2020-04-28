@@ -10,8 +10,8 @@ This pages have a way to use for user and information for developer.
 ## Vim Key Binder for Windows
 Vim, Vi is a powerful light-weight awesome editor, has the idia of OSS. These editor key bind has been inherited from the begining. The reason why is it is very intuitive and allow us to type keeping the positon of hand over key board without moving it to mouse. Therefore, I implemented key bind of Vim for manipulating Windows. This software provides key bind like Vim and original useful shortcut system and is light-weight.
 
-The most attractive things is that you can start any application with the "!" command according to the commands registered in "config/exapp.ini".
+The most attractive things is that you can start any application with the `!` command according to the commands registered in `config/exapp.ini`.
 
-However, if you install by installer, it makes ".win-vind" directory at Home directory instead of "config" directory.
+However, if you install by installer, it makes `.win-vind` directory at Home directory instead of `config` directory.
 
 <a href="https://github.com/pit-ray/win-vind/wiki/For-Users">**For Users**</a>
