@@ -103,7 +103,7 @@ Basically, key bind is based on Vim or Vi. If functions dones not exist in Origi
 
 ## Details of Functions
 ### Jump Cursor to Any by Keyboard Map
-Funcation is called by `f->*` or `f->*`. `*` is optional key registered to `enable.kmp`.  
+Funcation is called by `f->*` or `F->*`. `*` is optional key registered to `enable.kmp`.  
 This makes key coordinates on keyboard project coordinates of the desktop.
 
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/Jump2Any-image.png?raw=true" width="512">
