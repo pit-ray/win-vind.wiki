@@ -26,7 +26,7 @@ If you cannot understand, please send massage to me.
 
 
 ## Key Bind List
-Basically, key bind is based on Vim or Vi. Original functions are `highlighted`.  
+Basically, key bind is based on Vim or Vi. If functions dones not exist in Original Vim, are `highlighted`.  
 ### Rules of following list
 - `[key1][key2]` means typing key2 after key1 (key1->key2). For example, `ab` is `a->b`.  
 - `[key1]+[key2]` means typing key1 and key2 with same timing.
