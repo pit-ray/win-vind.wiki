@@ -14,5 +14,5 @@ VimやVi(以下Vim)は、非常に強力で軽量なエディタで、OSSの考�
 まず、魅力的な機能のうちの一つは、`!`コマンドで任意のアプリケーションを起動する機能です。オリジナルのVimでは、ターミナルでコマンドを実行する機能ですが、それに近い機能を実装しました。`!`の後に入力するコマンドは、設定ファイルの`exapp.ini`に追加することができます。絶対パスをオススメします。念のため述べておきますが、`exapp.ini`が含まれている`config`ディレクトリは、インストーラーを使用した場合は、ホームディレクトリに`.win-vind`ディレクトリとして作成されます。
 
 
-<a href="https://github.com/pit-ray/win-vind/wiki/For-Users">**使い方**</a>  
-<a href="https://github.com/pit-ray/win-vind/wiki/For-Developers">**開発者へ**</a>
+<a href="https://github.com/pit-ray/win-vind/wiki/%E4%BD%BF%E3%81%84%E6%96%B9-(For-Users-in-Japanese)">**使い方**</a>  
+<a href="https://github.com/pit-ray/win-vind/wiki/%E9%96%8B%E7%99%BA%E8%80%85%E3%81%B8(For-Developers-in-Japanese)">**開発者へ**</a>
