@@ -51,7 +51,7 @@ Basically, key bind is based on Vim or Vi. If functions dones not exist in Origi
 |Jump Cursor Horizontal Center|gm, gM|-|
 |Jump Cursor Vertical Center|M|-|
 |<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#jump-cursor-to-any-by-keyboard-map">`Jump Cursor to Any by Keyboard Map`</a>|f, F|-|
-|<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#Jump Cursor to Center of Active Window">`Jump Cursor to Center of Active Window`</a>|t, T|-|
+|<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#jump-cursor-to-center-of-active-window">`Jump Cursor to Center of Active Window`</a>|t, T|-|
 |Scroll Up|Ctrl+y|-|
 |Scroll Down|Ctrl+e|-|
 |Scroll Mid-Page Up|Ctrl+u|-|
@@ -95,8 +95,8 @@ Basically, key bind is based on Vim or Vi. If functions dones not exist in Origi
 |`Minimize Current Window`|:min, :hi, :hide|Win+Down|
 |`Snap Current Window to Left (resize half of screen)`|:lsplit|Win+Left|
 |`Snap Current Window to Right (resize half of screen)`|:rsplit|Win+Right|
-|<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#Start Command Prompt">`Start Command Prompt`</a>|:sh, :shell|-|
-|<a href="<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#Start Any Application">`Start Any Application`</a>|!|-|
+|<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#start-command-prompt">`Start Command Prompt`</a>|:sh, :shell|-|
+|<a href="<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#start-any-application">`Start Any Application`</a>|!|-|
 </details>
 <br>
 <br>
