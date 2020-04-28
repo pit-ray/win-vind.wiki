@@ -14,3 +14,4 @@ The most attractive things is that you can start any application with the "!" co
 
 However, if you install by installer, it makes ".win-vind" directory at Home directory instead of "config" directory.
 
+<a href="https://github.com/pit-ray/win-vind/wiki/For-Users">**For User Page**</a>
