@@ -22,9 +22,7 @@ If you cannot understand, please send massage to me.
 &nbsp;&nbsp;&nbsp;&nbsp;**Installer**&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.1-alpha/setup_win-vind_1.0.1_alpha_US.exe">Download</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;**Zip**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.1-alpha/win-vind_US.zip">Download</a>  
 </details> 
-<br>
-
-## Key Bind Map  
+<br>  
 
 
 ## Key Bind List
