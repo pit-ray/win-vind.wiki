@@ -126,6 +126,8 @@ Rules of `kmp` is as following.
 
 It is not supported `Fn` Key. In addition, Locked Key for example, `CapsLock` or `Kana` Key, is sometimes ignored.
 
+If you use installer, setting file is created `~/.win-vind/enable.kmp`, use zip, `./config/enable.kmp`.  
+
 <details><summary>KMPKeyCode List</summary>  
 
 |KMPKeyCode|Means|
@@ -176,6 +178,7 @@ Function is called by typing `:sh` or `:shell`.
 It start command prompt and is equal to typing `cmd` at Command Prompt.  
 You can change started application by rewriting `shell` in `exapp.ini`.  
 I recommend you to write full path.  
+If you use installer, setting file is created `~/.win-vind/exapp.ini`, use zip, `./config/exapp.ini`.  
 <br>
 
 ### Start Any Application
