@@ -44,7 +44,8 @@ Basically, key bind is based on Vim or Vi. Original functions are `highlighted`.
 |Select All|V|Ctrl+a|
 |Move Cursor Left|h, Ctrl+h, BkSpace, Left|-|
 |Move Cursor Right|l, Space, Right|-|
-|Move Cursor Up|k, -, gk, Ctrl+p, Up|-|
+|Move Cursor Up|k, -, gk, Up, Ctrl+p|-|
+|Move Cursor Down|j, +, gj, Down, Enter, Ctrl+j, Ctrl+n, Ctrl+m|-|
 |Jump Cursor Left End|0, ^, Home, g0, g^|-|
 |Jump Cursor Right End|$, End, g$|-|
 |Jump Cursor Top|gg|-|
