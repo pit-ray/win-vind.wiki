@@ -113,7 +113,7 @@ Thus, if you type `f->RCtrl`, jump mouse cursor to lower right.
 
 However, keyboard map is very hardware-dependent.  
 In default, a config directory has `enable.kmp`, `JP.kmp` or `US.kmp`. You can select language by naming `enable.kmp`.  
-If don't like default keyboard mapping, can make original `.kmp`.
+If don't like default keyboard mapping, can make optimized `.kmp`.
 Rules of `kmp` is as following.  
 - the deliminator is space.
 - Please write a pair per a line.
