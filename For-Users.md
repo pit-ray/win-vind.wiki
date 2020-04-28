@@ -1,6 +1,6 @@
 Thank you for visiting this pages!!!!  
   
-I want to explain how to use `win-vind`.  
+I want to explain how to use **win-vind**.  
 If you cannot understand, please send massage to me.  
 
 ## Supported OS
@@ -13,8 +13,14 @@ If you cannot understand, please send massage to me.
 <details>
 <summary>Latest version(v1.0.1α)</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Installer**&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.1-alpha/setup_win-vind_1.0.1_alpha.exe">Download</a>  
-&nbsp;&nbsp;&nbsp;&nbsp;**Zip**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.1-alpha/win-vind.zip">Download</a>  
+### Japanese
+&nbsp;&nbsp;&nbsp;&nbsp;**Installer**&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.1-alpha/setup_win-vind_1.0.1_alpha_JP.exe">Download</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;**Zip**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.1-alpha/win-vind_JP.zip">Download</a>  
+
+
+### English(US)  
+&nbsp;&nbsp;&nbsp;&nbsp;**Installer**&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.1-alpha/setup_win-vind_1.0.1_alpha_US.exe">Download</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;**Zip**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.1-alpha/win-vind_US.zip">Download</a>  
 </details> 
 <br>
 
@@ -97,10 +103,84 @@ Basically, key bind is based on Vim or Vi. Original functions are `highlighted`.
 
 ## Details of Functions
 ### Jump Cursor to Any by Keyboard Map
-Funcation is called by `t->*` or `T->*`. `*` is optional key registered to `enable.kmp`.  
-This 
+Funcation is called by `f->*` or `f->*`. `*` is optional key registered to `enable.kmp`.  
+This makes key coordinates on keyboard project coordinates of the desktop.
 
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/Jump2Any-image.png?raw=true" width="512">
+
+For example, it maps `Space` key to lower center.  
+Thus, if you type `f->RCtrl`, jump mouse cursor to lower right.  
+
+However, keyboard map is very hardware-dependent.  
+In default, a config directory has `enable.kmp`, `JP.kmp` or `US.kmp`. You can select language by naming `enable.kmp`.  
+If don't like default keyboard mapping, can make original `.kmp`.
+Rules of `kmp` is as following.  
+- the deliminator is space.
+- Please write a pair per a line.
+- syntax is  
+```
+ [Xposition]    [Yposition]    [KeyCode]  
+```  
+`Xposition` and `Yposition` are positive value. Also, Left Upper is (0, 0) and Max value of X means right end, Y does bottom.  
+`KeyCode` is ASCII Code or Original KeyCode.  
+
+It is not supported `Fn` Key. In addition, Locked Key for example, `CapsLock` or `Kana` Key, is sometimes ignored.
+
+<details><summary>KeyCode List</summary>  
+
+|KeyCode|Means|
+|---|---|
+|IME|unique key at Japanese keyboard in order to convert IME between Japanese and English|
+|Tab|-|
+|Enter|`Enter` or `Return`|
+|CapsLock|-|
+|Left|-|
+|Right|-|
+|Up|-|
+|Down|-|
+|BkSpace|`Back Space`|
+|Shift|`Left Shift` or `Right Shift`|
+|LShift|`Left Shift`|
+|RShift|`Right Shift`|
+|Ctrl|`Left Ctrl` or `Right Ctrl`|
+|Win|`Left Windows` or `Right Windows`|
+|LWin|`Left Windows`|
+|RWin|`Right Windows`|
+|Alt|`Left Alt` or `Right Alt`|
+|LAlt|`Left Alt`|
+|RAlt|`Right Alt`|
+|NoConvert|unique key at Japanese keyboard in order to cancel convert.|
+|Convert|unique key at Japanese keyboard in order to convert.|
+|Kana|unique key at Japanese keyboard in order to change between Hiragana and Katakana.|
+|Esc|`Escape`|
+|F1|`Function 1`|
+|F24|`Function 24` (supported from 1 to 24)|
+|SnapShot|`Print Screen` or `Prt Scr` or `Sys Rq`|
+|Scroll|-|
+|Pause|`Pause` or `Break`|
+|Insert|-|
+|Home|-|
+|End|-|
+|PageUp|-|
+|PageDown|-|
+|Delete|-|
+
+</details>
+<br>
 
 ### Jump Cursor to Center of Active Window
-### Start Command Prompt
+Function is called by typing `t` or `T`.  
+It makes cursor jump center of most foreground window.  
+<br>
+
+### Start Command Prompt  
+Function is called by typing `:sh` or `:shell`.  
+It start command prompt and is equal to typing `cmd` at Command Prompt.  
+You can change started application by rewriting `shell` in `exapp.ini`.  
+I recommend you to write full path.  
+<br>
+
 ### Start Any Application
+Function is called by typing `!*`. `*` is optional command.      
+It start a registerd application. You can register command to `exapp.ini` with full path.  
+<br>
