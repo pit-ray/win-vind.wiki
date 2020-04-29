@@ -24,6 +24,10 @@ If you cannot understand, please send massage to me.
 </details> 
 <br>  
 
+## Core System  
+- `ESC + F8 + F9` is safe forced termination.  
+<br>  
+
 
 ## Key Bind List
 Basically, key bind is based on Vim or Vi. If functions dones not exist in Original Vim, are `highlighted`.  
