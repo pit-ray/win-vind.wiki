@@ -9,10 +9,7 @@ If you cannot understand, please send massage to me.
 |Windows 10|1909|  
 <br>
 
-## Builded Links
-<details>
-<summary>Latest version(v1.0.1α)</summary>
-
+## Latest version (v1.0.2α)
 ### Japanese
 &nbsp;&nbsp;&nbsp;&nbsp;**Installer**&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.2-alpha/setup_win-vind_1.0.2_alpha_JP.exe">Download</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;**Zip**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.2-alpha/win-vind_1.0.2_alpha_JP.zip">Download</a>  
@@ -21,7 +18,6 @@ If you cannot understand, please send massage to me.
 ### English(US)  
 &nbsp;&nbsp;&nbsp;&nbsp;**Installer**&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.2-alpha/setup_win-vind_1.0.2_alpha_US.exe">Download</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;**Zip**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.2-alpha/win-vind_1.0.2_alpha_US.zip">Download</a>  
-</details> 
 <br>  
 
 ## Core System  
