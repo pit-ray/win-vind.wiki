@@ -9,19 +9,15 @@ Thank you for visiting this pages!!!!
 |Windows 10|1909|  
 <br>  
 
-## ビルド済みファイルのダウンロードリンク
-<details>
-<summary>最新バージョン (v1.0.1α)</summary>
-
+## 最新バージョン (v1.0.2α)  
 ### 日本語配列
-&nbsp;&nbsp;&nbsp;&nbsp;**インストーラ**&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.1-alpha/setup_win-vind_1.0.1_alpha_JP.exe">ダウンロードする</a>  
-&nbsp;&nbsp;&nbsp;&nbsp;**Zip**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.1-alpha/win-vind_JP.zip">ダウンロードする</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;**インストーラ**&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.2-alpha/setup_win-vind_1.0.2_alpha_JP.exe">ダウンロードする</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;**Zip**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.2-alpha/win-vind_1.0.2_alpha_JP.zip">ダウンロードする</a>  
 
 
 ### US配列   
-&nbsp;&nbsp;&nbsp;&nbsp;**インストーラ**&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.1-alpha/setup_win-vind_1.0.1_alpha_US.exe">ダウンロードする</a>  
-&nbsp;&nbsp;&nbsp;&nbsp;**Zip**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.1-alpha/win-vind_US.zip">ダウンロードする</a>  
-</details> 
+&nbsp;&nbsp;&nbsp;&nbsp;**インストーラ**&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.2-alpha/setup_win-vind_1.0.2_alpha_US.exe">ダウンロードする</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;**Zip**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.2-alpha/win-vind_1.0.2_alpha_US.zip">ダウンロードする</a>  
 <br>  
 
 ## 中枢システム   
