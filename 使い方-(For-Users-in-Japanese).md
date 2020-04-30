@@ -20,8 +20,9 @@ Thank you for visiting this pages!!!!
 &nbsp;&nbsp;&nbsp;&nbsp;**Zip**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.2-alpha/win-vind_1.0.2_alpha_US.zip">ダウンロードする</a>  
 <br>  
 
-## 中枢システム   
-- `ESC + F8 + F9`で安全な強制終了を行うことができます。    
+## コアシステム   
+- `ESC + F8 + F9`で安全な強制終了を行うことができます。
+- **win-vind**は、自身より高い権限を持つウィンドウを操作できないことがあります。例えば、最高権限を持つアプリケーションであるタスクマネージャを起動し、そのウィンドウを選択すると、**win-vind**側からはマウスの移動、クリック、スクロールなどの命令を一切出すことができません。もし、全てのウィンドウを同等に操作したい場合は、**win-vind**に管理者権限を与えることをオススメします。  
 <br>  
 
 
