@@ -126,7 +126,7 @@ Rules of `kmp` is as following.
 `Xposition` and `Yposition` are positive value. Also, Left Upper is (0, 0) and Max value of X means right end, Y does bottom.  
 `KeyCode` is ASCII Code or KMPKeyCode.  
 
-**It is not supported `Fn` Key**. In addition, **Toggle Key** for example, `CapsLock` or `NumLock`, is sometimes ignored.
+**It is not supported `Fn` Key**. In addition, **Toggle Key** for example, `CapsLock` or `NumLock`, is sometimes ignored because kept the push-down-state of key by hardware according to a product.
 
 If you use installer, setting file is created `~/.win-vind/enable.kmp`, use zip, `./config/enable.kmp`.  
 
