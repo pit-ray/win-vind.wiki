@@ -19,7 +19,7 @@ cd ..
 ```  
 
 ### インストーラのビルド  
-インストーラを作りたい場合、**CMake**の`cpack`コマンを利用してください。ただし、`cpack`のインストーラジェネレータに **Nullsoft Scriptable Install System(NSIS)** を採用しているため、WindowsにNSISをインストールする必要があります。(<a href="https://nsis.sourceforge.io/Download">NSISのダウンロードリンク</a>)  
+インストーラを作りたい場合、**CMake**の`cpack`コマンドを利用してください。ただし、`cpack`のインストーラジェネレータに **Nullsoft Scriptable Install System(NSIS)** を採用しているため、WindowsにNSISをインストールする必要があります。(<a href="https://nsis.sourceforge.io/Download">NSISのダウンロードリンク</a>)  
 
 **インストーラをビルドする前に、`include/path.hpp`の`_USE_INSTALLER`を`true`にしてください。** そうしないと、内部のパス選択が失敗します。 
 
