@@ -2,7 +2,7 @@
 
 ### Build Project  
 **This project use `<mutex>`**, so some MinGW without it will fail a build.  
-In this case, you will need to install other MinGW with `<mutex>`.  
+In this case, you will need to install other MinGW with `<mutex>`. (select `posix` at item called **Thread** in MinGW-Installer.)
 
 
 - Automatically Build  
