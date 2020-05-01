@@ -1,6 +1,6 @@
 ## Build instructions  
 
-### Build Project  
+### How to build Project  
 **This project use `<mutex>`**, so some MinGW without it will fail a build.  
 In this case, you will need to install other MinGW with `<mutex>`. (select `posix` at item called **Thread** in MinGW-Installer.)
 
@@ -22,12 +22,12 @@ cd ..
 ```  
 <br>  
 
-### Build Installer  
+### How to build Installer 
 If you want to make installer, please use `cpack` command of **CMake**.  
 However, the installer generator of `cpack` use **Nullsoft Scriptable Install System(NSIS)**.  
 Therefore, you will need to install its software to your Windows. (<a href="https://nsis.sourceforge.io/Download">Download Link of NSIS</a>)  
 
-Please change `_USE_INSTALLER` to `true` in `include/path.hpp` before building the installer.  
+**Please change `_USE_INSTALLER` to `true` in `include/path.hpp` before building the installer.**  
 
 - Automatically Build  
 I recommend executing `create_ins.bat`.    
@@ -36,8 +36,9 @@ I recommend executing `create_ins.bat`.
 ```
 
 - Manually Build  
+Move directory existed a builded binary.   
 ```shell
-cd debug
+cd release
 cpack .
 cd ..
 ```
