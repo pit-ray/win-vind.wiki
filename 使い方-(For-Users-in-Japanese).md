@@ -126,7 +126,7 @@ Thank you for visiting this pages!!!!
 `Xposition`と`Yposition`は正の値である必要があります。また、左上を(0, 0)とし、Xの最大値が右端、Yの最大値が下端となります。
 `KeyCode`は、ASCIIコードかKMPキーコードである必要があります。  
 
-`Fn`キーは対応しておらず(Win32APIの関係上)、`CapsLock`や`Kana`のようなハードウェア的にキーボードをロックするキーはしばしば機能しない可能性があります。  
+**`Fn`キーは対応していません**(Win32APIの関係上)。また、`CapsLock`や`NumLock`のようなトグルキーは、押下状態がハードウェア的に固定され、認識されない可能性があります。  
 
 <details><summary>KMPキーコードのリスト</summary>  
 
