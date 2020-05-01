@@ -38,7 +38,7 @@ I recommend executing `create_ins.bat`.
 - Manually Build  
 Move directory existed a builded binary.   
 ```shell
-cd release
+cd debug
 cpack .
 cd ..
 ```
