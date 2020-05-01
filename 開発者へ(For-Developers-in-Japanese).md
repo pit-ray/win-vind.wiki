@@ -1,9 +1,14 @@
-## ビルド方法
+## ビルド方法  
+### プロジェクトのビルド  
+**このプロジェクトは、`<mutex>`を使用しています。** したがって、`<mutex>`を含んでいないMinGWを利用する場合、ビルドが失敗します。その場合、`<mutex>`を含んだMinGWをインストールすることをお勧めします。(MinGWのインストーラの**Thread**項目で`posix`を選択)
+
+- 自動ビルド  
  `build.bat`を次のように実行することをお勧めします。  
 ``` shell
 ./build.bat [-debug/-release]
 ```
 
+- 手動ビルド  
 手動で行いたい場合は、次のようにCMakeを利用してください。  
 ```shell
 mkdir debug
@@ -13,10 +18,21 @@ mingw32-make -f Makefile
 cd ..
 ```  
 
-インストーラを作りたい場合は、ビルド済みのディレクトリに移動し、次のようなコマンドを打ちます。  
-(NSISが必要になるため、各自でインストールしてください。)  
+### インストーラのビルド  
+インストーラを作りたい場合、**CMake**の`cpack`コマンを利用してください。ただし、`cpack`のインストーラジェネレータに **Nullsoft Scriptable Install System(NSIS)** を採用しているため、WindowsにNSISをインストールする必要があります。(<a href="https://nsis.sourceforge.io/Download">NSISのダウンロードリンク</a>)  
+
+**インストーラをビルドする前に、`include/path.hpp`の`_USE_INSTALLER`を`true`にしてください。** そうしないと、内部のパス選択が失敗します。 
+
+- 自動ビルド  
+`create_ins.bat`を実行してください。
+```
+./create_ins.bat  
+```
+
+- 手動ビルド  
+ビルド済みのディレクトリに移動し、次のようなコマンドを打ちます。    
 ```shell
-cd debug
+cd release
 cpack .
 cd ..
 ```
