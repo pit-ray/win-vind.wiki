@@ -13,7 +13,8 @@ Vim, Vi is a powerful light-weight awesome editor, has the idia of OSS. These ed
 Of course,  you can disable this application, by typing `i` in order to change mode to `Insert Mode`. Thus, It's not only the idea of Mouse-less, but it can also be used as an auxiliary tool for GUI operation.  
 **win-vind** provides the light weight **Hybrid UI System of CUI and GUI**.  
 
+<!--
 The most of attractive things is that you can start any application with the `!` command according to the commands registered in `exapp.ini`. If you install by installer, it makes `.win-vind` directory at Home directory instead of `config` directory included `exapp.ini`.
-
+-->
 <a href="https://github.com/pit-ray/win-vind/wiki/For-Users">**For Users**</a>  
 <a href="https://github.com/pit-ray/win-vind/wiki/For-Developers">**For Developer**</a>
