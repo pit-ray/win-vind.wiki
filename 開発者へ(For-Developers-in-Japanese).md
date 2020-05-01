@@ -32,7 +32,7 @@ cd ..
 - 手動ビルド  
 ビルド済みのディレクトリに移動し、次のようなコマンドを打ちます。    
 ```shell
-cd release
+cd debug
 cpack .
 cd ..
 ```
