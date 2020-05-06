@@ -187,6 +187,9 @@ If you use installer, setting file is created `~/.win-vind/exapp.ini`, use zip, 
 Function is called by typing `!*`. `*` is optional command.      
 It start a registerd application. You can register command to `exapp.ini` with full path.  
 <br>
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/cmd-demo.gif?raw=true">  
+<br>
+
 
 
 ## Options  
