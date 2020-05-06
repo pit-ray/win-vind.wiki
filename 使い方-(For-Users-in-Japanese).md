@@ -187,6 +187,8 @@ LinuxなどのUnix系OSのシェルが、Windowsではコマンドプロンプ�
 記述方法は先ほど述べた通りですが、こちらも絶対パスをお勧めします。  
 `:shell`の根本的な仕組みは同じです。  
 <br>
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/cmd-demo.gif?raw=true">  
+<br>
 
 
 ## オプション  
