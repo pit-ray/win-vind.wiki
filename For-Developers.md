@@ -71,7 +71,7 @@ In the end, you must register to `OptionLoader` class.
 ||Product and Version|
 |---|---|
 |OS|Windows 10 Home 64bit 1909|
-|Framework|MinGW-W64-builds-4.3.5|
+|Framework|MinGW-W64-builds-4.3.5, CMake 3.14.4|
 |Compiler|GNU GCC 8.20|
 |Used Library|Boost 1.72.0, Win32API, STL|
 |CPU|AMD Ryzen 2600|
