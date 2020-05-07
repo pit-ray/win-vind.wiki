@@ -63,7 +63,7 @@ cd ..
 ||名称やバージョン|
 |---|---|
 |OS|Windows 10 Home 64bit 1909|
-|フレームワーク|MinGW-W64-builds-4.3.5|
+|フレームワーク|MinGW-W64-builds-4.3.5, CMake 3.14.4|
 |コンパイラ|GNU GCC 8.20|
 |使用したライブラリ|Boost 1.72.0, Win32API, STL|
 |CPU|AMD Ryzen 2600|
