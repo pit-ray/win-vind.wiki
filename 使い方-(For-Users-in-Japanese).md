@@ -98,7 +98,7 @@ Thank you for visiting this pages!!!!
 |`win-vind`の設定を開く|:set, :config|
 |`win-vind`を終了する|:exit|
 |ファイルを開く|:find, :e, :e!, :open, :edit, :edit!|
-|ディレクトリを作成する|:mkdir, :md|
+|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#ディレクトリを作成する">ディレクトリを作成する</a>|:mkdir, :md|
 </details>
 <br>
 <br>
@@ -200,7 +200,7 @@ LinuxなどのUnix系OSのシェルが、Windowsではコマンドプロンプ�
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/cmd-demo.gif?raw=true">  
 <br>
 
-###　ディレクトリを作成
+### ディレクトリを作成する  
 `:mkdir C://FULLPATH/DIRNAME`または`:mkdir DIRNAME`により呼び出されます。  
 後者は、現在の`explorer.exe`で開いているディレクトリのパスに一致します。
 
