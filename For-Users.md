@@ -1,7 +1,7 @@
 Thank you for visiting this pages!!!!  
   
 If you read this, you would be a Vim specialist or accustomed to Vim.  
-Therefore, I want to explain only about some differences between `win-vind` and `vim`.  
+Therefore, I want to explain only about some differences between `win-vind` and Vim.  
 
 Should you have any questions, please send message to me.  
 
