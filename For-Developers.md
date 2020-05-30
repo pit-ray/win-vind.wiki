@@ -27,27 +27,15 @@ If you want to make installer, please use `cpack` command of **CMake**.
 However, the installer generator of `cpack` use **Nullsoft Scriptable Install System(NSIS)**.  
 Therefore, you will need to install its software to your Windows. (<a href="https://nsis.sourceforge.io/Download">Download Link of NSIS</a>)  
 
-**Please change `_USE_INSTALLER` to `true` in `include/path.hpp` before building the installer.**  
-
 - Automatically Build  
 I recommend executing `create_ins.bat`.    
 ```
 ./create_ins.bat
 ```
 
-- Manually Build  
-Move directory existed a builded binary.   
-```shell
-cd debug
-cpack .
-cd ..
-```
-<br>  
-
 ## Informations relating to this project
 - This licence is MIT. (details is in footer.)  
-- This GUI is a temporary and simply by Win32API, therefore will be replace by a GUI(For example, Qt...) in the future.
-- It is designed by Polymorphism and Pimpl idiom. 
+- It is mainly designed by Polymorphism and Pimpl idiom. 
 - If you can help me, please request information or `Pull Request`.  
 - Class Information.  
 
@@ -63,7 +51,7 @@ This is called by `:*`. You can implement new commands, please do like `BindedFu
 
 - `DynamicOption`  
 Please use it in order to allow to change ON/OFF on running process, use dynamically resource need to refresh resource.   
-If you want to implement new options, its derived class is need to implement `do_process`, `do_disable`, `do_enable`, `name`.  In addition, add name `option.ini`.  
+If you want to implement new options, its derived class is need to implement `do_process`, `do_disable`, `do_enable`, `name`.  In addition, add name `option_bool.ini`.  
 In the end, you must register to `OptionLoader` class.  
 <br>
  
