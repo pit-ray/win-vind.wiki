@@ -1,6 +1,6 @@
 Thank you for visiting this pages!!!!  
 
-このページにお越しいただいた方は、Vimに魅了され、Vimのキーバインドが無いと生きていけないような方だと思います。  
+このページにお越しいただいた方は、重度のVimmerかと思います。  
 `win-vind`は基本的にVimに基づいているため、Vimと`win-vind`の違う点だけをいくつか紹介していきたいと思います。
 
 ご不明な点がございましたら、ご連絡頂けると幸いです。  
@@ -200,6 +200,9 @@ LinuxなどのUnix系OSのシェルが、Windowsではコマンドプロンプ�
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/cmd-demo.gif?raw=true">  
 <br>
 
+###　ディレクトリを作成
+`:mkdir C://FULLPATH/DIRNAME`または`:mkdir DIRNAME`により呼び出されます。  
+後者は、現在の`explorer.exe`で開いているディレクトリのパスに一致します。
 
 ## オプション  
 設定は、`設定/オプション`にあります。  
