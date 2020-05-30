@@ -94,7 +94,7 @@ You could view full bind lists at `Preferences/Bind Lists` in system tray.
 |Show `win-vind` Config Window|:set, :config|
 |Exit `win-vind`|:exit|
 |Open Other File|:find, :e, :e!, :open, :edit, :edit!|
-|Make Directory|:mkdir, :md|
+|<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#make-directory">Make Directory</a>|:mkdir, :md|
 </details>
 <br>
 <br>
