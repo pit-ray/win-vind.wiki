@@ -177,26 +177,28 @@ If you use installer, setting file is created `~/.win-vind`, use zip, `config`.
 <br>
 
 ### Jump Cursor to Center of Active Window
-Function is called by typing `t` or `T`.  
+Its function is called by typing `t` or `T`.  
 It makes cursor jump center of most foreground window.  
 <br>
 
 ### Start Command Prompt  
-Function is called by typing `:sh` or `:shell`.  
+Its function is called by typing `:sh` or `:shell`.  
 It start command prompt and is equal to typing `cmd` at Command Prompt.  
 You can change started application by rewriting `shell` in `Preferences/Shortcut Apps`.  
 <img src="https://github.com/pit-ray/pit-ray.github.io/raw/master/win-vind/config_shortapps.jpg?raw=true" width=512>
 <br>
 
 ### Start Any Application
-Function is called by typing `!*`. `*` is optional command.      
+Its function is called by typing `!*`. `*` is optional command.      
 It starts a registerd application and you can register command to `Preferences/Shortcut Apps`.  
 
 If you register `notepad.exe` as `notepad`, could launch it by typing `:!notepad` like below.
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/cmd-demo.gif?raw=true">  
 <br>
 
-
+### Make Directory
+Its function is called by `:mkdir C://FULLPATH/DIRNAME` or `:mkdir DIRNAME`.  
+The latter's path is directory opening by `explorer.exe`.  
 
 ## Options  
 There are settings at at `Preferences/Options` in system tray.  
