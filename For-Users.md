@@ -190,7 +190,7 @@ You can change started application by rewriting `shell` in `Preferences/Shortcut
 
 ### Start Any Application
 Function is called by typing `!*`. `*` is optional command.      
-It start a registerd application. You can register command to `Preferences/Shortcut Apps`.  
+It starts a registerd application and you can register command to `Preferences/Shortcut Apps`.  
 
 If you register `notepad.exe` as `notepad`, could launch it by typing `:!notepad` like below.
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/cmd-demo.gif?raw=true">  
