@@ -1,6 +1,9 @@
 Thank you for visiting this pages!!!!  
 
-このページでは、**win-vind**の使い方を説明します。もし、ご不明な点やご指摘等ありましたら、ご連絡頂けると幸いです。  
+このページにお越しいただいた方は、Vimに魅了され、Vimのキーバインドが無いと生きていけないような方だと思います。  
+`win-vind`は基本的にVimに基づいているため、Vimと`win-vind`の違う点だけをいくつか紹介していきたいと思います。
+
+ご不明な点がございましたら、ご連絡頂けると幸いです。  
 <br>  
 
 ## 対応 OS
@@ -9,112 +12,120 @@ Thank you for visiting this pages!!!!
 |Windows 10|1909|  
 <br>  
 
-## 最新バージョン (v1.0.2α)  
-### 日本語配列
-&nbsp;&nbsp;&nbsp;&nbsp;**インストーラ**&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.2-alpha/setup_win-vind_1.0.2_alpha_JP.exe">ダウンロードする</a>  
-&nbsp;&nbsp;&nbsp;&nbsp;**Zip**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.2-alpha/win-vind_1.0.2_alpha_JP.zip">ダウンロードする</a>  
+## 最新バージョン (v1.2.0β)  
+|種類|URL|
+|---|---|
+|インストーラ|<a href="https://github.com/pit-ray/win-vind/releases/download/v1.2.0-beta/setup_win-vind_1.2.0_beta.exe">ダウンロード</a>|
+|Zip|<a href="https://github.com/pit-ray/win-vind/releases/download/v1.2.0-beta/win-vind_1.2.0_beta.zip">ダウンロード</a>|
 
+初期設定では、英語配列かつ英語のインターフェースですが、タスクトレイの設定から変更することができます。    
 
-### US配列   
-&nbsp;&nbsp;&nbsp;&nbsp;**インストーラ**&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.2-alpha/setup_win-vind_1.0.2_alpha_US.exe">ダウンロードする</a>  
-&nbsp;&nbsp;&nbsp;&nbsp;**Zip**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/pit-ray/win-vind/releases/download/v1.0.2-alpha/win-vind_1.0.2_alpha_US.zip">ダウンロードする</a>  
+<br>
+
+## 概要  
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/mode_overview.jpg?raw=true" width=700 title="Mode Overview">  
+
+<br>  
 <br>  
 
+`win-vind`は、本家Vimに基づいて、多くのホットキーとコマンドをサポートしています。大きく違う点は、モードが2層から構成されることと、GUI操作のための独自の機能を実装していることです。具体的には、`GUIモード`と`Editorモード`です。  
+
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/GUIandEditor.jpg?raw=true">  
+
+### GUIモード  
+`win-vind`起動後のデフォルトモードです。操作対象はマウスカーソルで、`h`を押せばカーソルが左へ動きます。ただし、マウスカーソルには行や列といった概念が無いため、代わりの機能を沢山用意しました。  
+
+### Editorモード  
+`メモ帳`や`Microsoft Office Word`のような一般的なテキストエディタで、Vimをエミュレートできます。操作対象は、テキストコントロールのキャレットです。つまり、主としてマウスを使うエディタで、Vimのキーバインドで操作することができます。  
+<br>
+<br>
+
 ## コアシステム   
-- `ESC + F8 + F9`で安全な強制終了を行うことができます。
+- `F8 + F9`で安全な強制終了を行うことができます。
 - **win-vind**は、自身より高い権限を持つウィンドウを操作できないことがあります。例えば、最高権限を持つアプリケーションであるタスクマネージャを起動し、そのウィンドウを選択すると、**win-vind**側からはマウスの移動、クリック、スクロールなどの命令を一切出すことができません。もし、全てのウィンドウを同等に操作したい場合は、**win-vind**に管理者権限を与えることをオススメします。(Windows10では、プロパティから**管理者としてこのプログラムを実行する**にチェックを入れると、スタートアップから起動できなくなるため、タスクスケジューラを用いた方法をお試しください)  
 <br>  
 
 
 ## キーバインドのリスト  
-基本的には、VimやViと同様のキーバインドですが、独自の機能の場合は、`ハイライト`します。　　
-
 ### 次のリストの表記法   
-- `[key1][key2]`は、key1の次にkey2をタイピングすることを表しています(key1->key2)。例えば、`ab`は`a->b`を意味しています。  
-- `[key1]+[key2]`は、key1とkey2を同時にタイピングすることを表しています。  
-- `,`は、`または`ということを表しています。どのタイプでも機能します。  
+- `[key1](+)[key2]`は、key1とkey2を同時にタイピングすることを表しています。  
+- `[key1]->[key2]`は、key1の次にkey2をタイピングすることを表しています。  
+- `|`は、「または」を表しています。
 - 小文字と大文字は区別されています。例えば、`a`は`a`で、`A`は`Shift+a`ということになります。  
-<br> 
-<details><summary>キーバインド</summary>
 
-|機能名|バインドされているキー|Windowsにおける同様のショートカット|
-|---|---|---|
-|Normalモード|Left+ESC, Right+ESC, Up+Esc, F9|-|
-|Insertモード|i|-|
-|Visualモード|v|-|
-|`全選択`|V|Ctrl+a|
-|カーソルを左に移動|h, Ctrl+h, BkSpace, Left|-|
-|カーソルを右に移動|l, Space, Right|-|
-|カーソルを上に移動|k, -, gk, Up, Ctrl+p|-|
-|カーソルを下に移動|j, +, gj, Down, Enter, Ctrl+j, Ctrl+n, Ctrl+m|-|
-|カーソルを左端に移動|0, ^, Home, g0, g^|-|
-|カーソルを右端に移動|$, End, g$|-|
-|カーソルを上端に移動|gg|-|
-|カーソルを下端に移動|G|-|
-|カーソルを水平方向の中央に移動|gm, gM|-|
-|カーソルを垂直方向の中央に移動|M|-|
-|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#カーソルをキー配置に従って任意の場所に移動">`カーソルをキー配置に従って任意の場所に移動`</a>|f, F|-|
-|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#カーソルをアクティブなウィンドウの中心に移動">`カーソルをアクティブなウィンドウの中心に移動`</a>|t, T|-|
-|上スクロール|Ctrl+y|-|
-|下スクロール|Ctrl+e|-|
-|上スクロール(ページ半分)|Ctrl+u|-|
-|下スクロール(ページ半分)|Ctrl+f|-|
-|上スクロール(1ページ分)|Ctrl+b|-|
-|下スクロール(1ページ分)|Ctrl+f|-|
-|左スクロール|zh, z+h|-|
-|右スクロール|zl, z+l|-|
-|左スクロール(ページ半分)|zH, z+H|-|
-|右スクロール(ページ半分)|zL, z+L|-|
-|`左クリック`|o, O|-|
-|`右クリック`|a, A|-|
-|コピー|y, yy, Y|Ctrl+c|
-|貼り付け|p, P|Ctrl+v|
-|切り取り|dd, D|Ctrl+x|
-|選択時は切り取り、それ以外はDeleteキー|x, X, Delete|Delete|
-|やり直し|Ctrl+r|Ctrl+y|
-|元に戻す|u, U|Ctrl+z|
-|`仮想デスクトップを左に移動`|gT|Ctrl+Win+Left|
-|`仮想デスクトップを右に移動`|gt|Ctrl+Win+Right|
-|文字検索|/, ?|F3|
-|`現在のウィンドウを閉じる`|(Ctrl+w)q, (Ctrl+w)c|-|
-|`ウィンドウを切り替える`|(Ctrl+w)s|Alt+Tab|
-|`ウィンドウを最大化`|(Ctrl+w)k, (Ctrl+w)a|Win+Up|
-|`ウィンドウを最小化(ウィンドウが最大化している場合は、元の大きさに戻す)`|(Ctrl+w)j, (Ctrl+w)i|Win+Down|
-|`ウィンドウを画面の左半分にする`|(Ctrl+w)h, (Ctrl+w)<|Win+Left|
-|`ウィンドウを画面の右半分にする`|(Ctrl+w)l, (Ctrl+w)>|Win+Right|
-|`次のページへ進む(ブラウザやエクスプローラ)`|>|Alt+Right|
-|`前のページに戻る(ブラウザやエクスプローラ)`|<|Alt+Left|
+タスクトレイ(システムトレイ)の`設定/バインドリスト`にて、全てのキーバインドを参照できます。  
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/bind_lits_JP.jpg?raw=true" width=600>  
+
+<br> 
+<details><summary>GUI キーバインド</summary>
+
+|機能名|バインドされているキー|
+|---|---|
+|Normalモード|Left(+)ESC \| Right(+)ESC \| Up(+)Esc \| Down(+)Esc \| F9|
+|エディタモード|I|
+|全選択|V|
+|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#カーソルをキー配置に従って任意の場所に移動">カーソルをキー配置に従って任意の場所に移動</a>|f \| F|
+|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#カーソルをアクティブなウィンドウの中心に移動">カーソルをアクティブなウィンドウの中心に移動</a>|t \| T|
+|左クリック|o \| O|
+|右クリック|a \| A|
+|左の仮想デスクトップに移動|g->T|
+|右の仮想デスクトップに移動|g->t|
+|現在のウィンドウを閉じる|Ctrl(+)w->q \| Ctrl(+)w->c|
+|ウィンドウを切り替える|Ctrl(+)w->s|
+|ウィンドウを最大化|Ctrl(+)w->k \| Ctrl(+)w->a|
+|ウィンドウを最小化(ウィンドウが最大化している場合は、元の大きさに戻す)|Ctrl(+)w->j \| Ctrl(+)w->i|
+|ウィンドウを画面の左半分にする|Ctrl(+)w->h \| Ctrl(+)w-><|
+|ウィンドウを画面の右半分にする|Ctrl(+)w->l \| Ctrl+w->>|
+|次のページへ進む(ブラウザやエクスプローラ)|>|
+|前のページに戻る(ブラウザやエクスプローラ)|<|
 </details>
 
-<details><summary>コマンド</summary>
+<details><summary>GUI コマンド</summary>
 
 |機能|コマンド|Windowsにおける同様のショートカット|
 |---|---|---|
 |保存する|:w, :w_f, :w_a, :w_c, :up, :wall|Ctrl+s|
 |作業中のドキュメントを閉じる(複数のタブを開いている場合)|:q, :q!, :qa, :qa!|Ctrl+F4|
 |現在のウィンドウを閉じる|:cl, :close|Alt+F4|
-|`ウィンドウを最大化`|:max, :on, :only|Win+Up|
-|`ウィンドウを最小化`|:min, :hi, :hide|Win+Down|
-|`ウィンドウを画面の左半分にする`|:lsplit|Win+Left|
-|`ウィンドウを画面の左半分にする`|:rsplit|Win+Right|
-|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#コマンドプロンプトを起動">`コマンドプロンプトを起動`</a>|:sh, :shell|-|
-|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#任意のアプリを実行">`任意のアプリを実行`</a>|:!|-|
+|ウィンドウを最大化|:max, :on, :only|Win+Up|
+|ウィンドウを最小化|:min, :hi, :hide|Win+Down|
+|ウィンドウを画面の左半分にする|:lsplit|Win+Left|
+|ウィンドウを画面の左半分にする|:rsplit|Win+Right|
+|新しいウィンドウを開く|:new|
+|ウィンドウを再読み込み|:reload|
+|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#コマンドプロンプトを起動">コマンドプロンプトを起動</a>|:sh, :shell|-|
+|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#任意のアプリを実行">任意のアプリを実行</a>|:!|-|
+|`win-vind`の設定を開く|:set, :config|
+|`win-vind`を終了する|:exit|
+|ファイルを開く|:find, :e, :e!, :open, :edit, :edit!|
+|ディレクトリを作成する|:mkdir, :md|
 </details>
 <br>
 <br>
 
+
 ## 機能の詳細  
 ### カーソルをキー配置に従って任意の場所に移動  
-`f->*`または`f->*`をタイプすると機能します。`*`は`enable.kmp`に登録された任意のキーを示しています。  
 この機能は、キーボードのキーの座標をデスクトップの座標に投影します。  
 
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/Jump2Any-image.png?raw=true" width="512">
 
 例えば、`スペース`キーは、下端の中央に対応します。つまり、もし`f->RCtrl`とタイピングすると、マウスは右下に移動します。    
 
-しかしながら、キーボードの配置というのは、非常にハードウェアに依存してます。  
-デフォルトでは、設定ディレクトリの中に`enable.kmp`, `JP.kmp`, `US.kmp`がありますが、`enable.kmp`という名前のファイルが読み込まれるようになっています。したがって、独自のファイルを作り、`enable.kmp`と名付けることで、それぞれのキーボードに最適な配置にすることができます。  
-もし、標準のキーボード配列が気に食わなければ、最適な`.kmp`ファイルを作ることをお勧めします。因みに、デファルトでは、テンキーレスの東プレRealforce91UDK-Gの配列にしてあります。
+`f->*`または`f->*`をタイプすると機能します。`*`は`.kmp`に登録された任意のキーを示しています。  
+`設定/詳細設定/共通/キーボード配列`でキーボード配列を選択することができます。  
+
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/kb_type_JP.jpg?raw=true">  
+
+選択によって次のような`.kmp`ファイルが読み込まれます。
+|項目|読み込まれるファイル|
+|---|---|
+|日本語(106/109)|JP.kmp|
+|英語(101/102)|US.kmp|
+|カスタム|custom.kmp|
+
+キーボードの配置は、非常にハードウェアに依存してます。  
+もし、標準のキーボード配列が気に食わなければ、最適な`custom.kmp`ファイルを作ることをお勧めします。因みに、デファルトでは、テンキーレスの東プレRealforce91UDK-Gの配列にしてあります。
   
 `.kmp`ファイルの規則を次に示します。
 - 区切り文字はスペースです
@@ -171,33 +182,31 @@ Thank you for visiting this pages!!!!
 ### カーソルをアクティブなウィンドウの中心に移動  
 `t`または`T`をタイプすることで機能します。  
 最も前にあるウィンドウの中心にカーソルを移動します。また、カーソルはウィンドウ内に無くても大丈夫です。  
-特に、`Ctrl+w -> s`でウィンドウを切り替えたあとや`!`コマンドのあとにこの機能を使うと、非常に便利かと思います。  
+
 <br>
 
 ### コマンドプロンプトを起動  
 `:sh`または`:shell`とタイプすることで起動します。  
 LinuxなどのUnix系OSのシェルが、Windowsではコマンドプロンプトに対応するため、このような機能としましたが、PowerShellやCmderのようなサードパーティ製のターミナルに変更することも可能です。  
-`exapp.ini`内の`shell`を好みのターミナルの実行パスへと変えることで、起動するソフトが変更されます。  
-ホームでも述べましたが、インストーラを用いた場合、`~/.win-vind/exapp.ini`に生成され、zip版では`./config/exapp.ini`にあります。  
-`exapp.ini`に記述する際は、絶対パスをお勧めします。  
+`設定/アプリのショートカット`の一番上`shell`を好みのターミナルの実行パスへと変えることで、起動するソフトが変更されます。  
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/config_shortapps_JP.jpg?raw=true" width=512>  
 <br>
 
 ### 任意のアプリを実行  
-`!*`とタイプすることで呼び出されます。`*`は任意のコマンドであり、`exapp.ini`に登録されたコマンドである必要があります。  
-記述方法は先ほど述べた通りですが、こちらも絶対パスをお勧めします。  
-`:shell`の根本的な仕組みは同じです。  
+`!*`とタイプすることで呼び出されます。`*`は任意のコマンドであり、`設定/アプリのショートカット`に登録されたコマンドである必要があります。  
+
+もし、`notepad.exe`を`notepad`として登録すると、`:!notepad`で次のように起動します。  
 <br>
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/cmd-demo.gif?raw=true">  
 <br>
 
 
 ## オプション  
+設定は、`設定/オプション`にあります。  
+
 ### AutotrackPopup  
-タスクトレイのアイコンで右クリックし、メニューから有効にできます。  
 例えば、`このファイルをごみ箱に移動しますか？`というポップアップに自動でカーソルを移動させます。  
 <br>
 
 ### DisplayCommand  
-タスクトレイのアイコンで右クリックし、メニューから有効にできます。 
 `:`によるコマンドを画面に表示します。  
-表示される文字に関する設定は、`default.ini`にあります。
