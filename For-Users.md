@@ -57,6 +57,7 @@ You could view full bind lists at `Preferences/Bind Lists` in system tray.
 |Functions|binds|
 |---|---|
 |Normal Mode|Left(+)ESC \| Right(+)ESC \| Up(+)Esc \| Down(+)Esc \| F9|
+|Editor Mode|I|
 |Select All|V|
 |<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#jump-cursor-to-any-by-keyboard-map">Jump Cursor to Any by Keyboard Map</a>|f \| F|
 |<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#jump-cursor-to-center-of-active-window">Jump Cursor to Center of Active Window</a>|t \| T|
