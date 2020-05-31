@@ -82,23 +82,23 @@ Thank you for visiting this pages!!!!
 
 <details><summary>GUI コマンド</summary>
 
-|機能|コマンド|Windowsにおける同様のショートカット|
-|---|---|---|
-|保存する|:w, :w_f, :w_a, :w_c, :up, :wall|Ctrl+s|
-|作業中のドキュメントを閉じる(複数のタブを開いている場合)|:q, :q!, :qa, :qa!|Ctrl+F4|
-|現在のウィンドウを閉じる|:cl, :close|Alt+F4|
-|ウィンドウを最大化|:max, :on, :only|Win+Up|
-|ウィンドウを最小化|:min, :hi, :hide|Win+Down|
-|ウィンドウを画面の左半分にする|:lsplit|Win+Left|
-|ウィンドウを画面の左半分にする|:rsplit|Win+Right|
+|機能|コマンド|
+|---|---|
+|保存する|:w \| :w_f \| :w_a \| :w_c \| :up \| :wall|
+|作業中のドキュメントを閉じる(複数のタブを開いている場合)|:q \| :q! \| :qa \| :qa!|
+|現在のウィンドウを閉じる|:cl \| :close|
+|ウィンドウを最大化|:max \| :on \| :only|
+|ウィンドウを最小化|:min \| :hi \| :hide|
+|ウィンドウを画面の左半分にする|:lsplit|
+|ウィンドウを画面の左半分にする|:rsplit|
 |新しいウィンドウを開く|:new|
 |ウィンドウを再読み込み|:reload|
-|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#コマンドプロンプトを起動">コマンドプロンプトを起動</a>|:sh, :shell|-|
-|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#任意のアプリを実行">任意のアプリを実行</a>|:!|-|
-|`win-vind`の設定を開く|:set, :config|
+|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#コマンドプロンプトを起動">コマンドプロンプトを起動</a>|:sh \| :shell|
+|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#任意のアプリを実行">任意のアプリを実行</a>|:!|
+|`win-vind`の設定を開く|:set \| :config|
 |`win-vind`を終了する|:exit|
-|ファイルを開く|:find, :e, :e!, :open, :edit, :edit!|
-|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#ディレクトリを作成する">ディレクトリを作成する</a>|:mkdir, :md|
+|ファイルを開く|:find \| :e \| :e! \| :open \| :edit \| :edit!|
+|<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#ディレクトリを作成する">ディレクトリを作成する</a>|:mkdir \| :md|
 </details>
 <br>
 <br>
