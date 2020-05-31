@@ -90,7 +90,7 @@ Thank you for visiting this pages!!!!
 |ウィンドウを最大化|:max \| :on \| :only|
 |ウィンドウを最小化|:min \| :hi \| :hide|
 |ウィンドウを画面の左半分にする|:lsplit|
-|ウィンドウを画面の左半分にする|:rsplit|
+|ウィンドウを画面の右半分にする|:rsplit|
 |新しいウィンドウを開く|:new|
 |ウィンドウを再読み込み|:reload|
 |<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#コマンドプロンプトを起動">コマンドプロンプトを起動</a>|:sh \| :shell|
