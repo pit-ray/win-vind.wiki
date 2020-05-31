@@ -79,22 +79,22 @@ You could view full bind lists at `Preferences/Bind Lists` in system tray.
 
 |Functions|Commands|
 |---|---|
-|Save Opened File|:w, :w_f, :w_a, :w_c, :up, :wall|
-|Close Opened File(Tab)|:q, :q!, :qa, :qa!|
-|Close Current Window|:cl, :close|
-|Switch Window|:sw, :switch|
-|Maximize Current Window|:max, :on, :only|
-|Minimize Current Window|:min, :hi, :hide|
+|Save Opened File|:w \|:w_f \|:w_a \| :w_c \| :up \| :wall|
+|Close Opened File(Tab)|:q \| :q! \| :qa \| :qa!|
+|Close Current Window|:cl \| :close|
+|Switch Window|:sw \| :switch|
+|Maximize Current Window|:max \| :on \| :only|
+|Minimize Current Window|:min \| :hi \| :hide|
 |Snap Current Window to Left (resize half of screen)|:lsplit|
 |Snap Current Window to Right (resize half of screen)|:rsplit|
 |Open New Window|:new|
 |Reload Current Window|:reload|
-|<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#start-command-prompt">Start Command Prompt</a>|:sh, :shell|
+|<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#start-command-prompt">Start Command Prompt</a>|:sh \| :shell|
 |<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#start-any-application">Start Any Application</a>|:!|
-|Show `win-vind` Config Window|:set, :config|
+|Show `win-vind` Config Window|:set \| :config|
 |Exit `win-vind`|:exit|
-|Open Other File|:find, :e, :e!, :open, :edit, :edit!|
-|<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#make-directory">Make Directory</a>|:mkdir, :md|
+|Open Other File|:find \| :e \| :e! \| :open \| :edit \| :edit!|
+|<a href="https://github.com/pit-ray/win-vind/wiki/For-Users#make-directory">Make Directory</a>|:mkdir \| :md|
 </details>
 <br>
 <br>
