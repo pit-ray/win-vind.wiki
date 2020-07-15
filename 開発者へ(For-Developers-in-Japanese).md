@@ -65,7 +65,7 @@ cd ..
 ### プロジェクト  
 このOSSプロジェクトは、`MITライセンス`を採用しています。  
 コード内のBoostライブラリは、[`The Boost Software License 1.0`](https://www.boost.org/users/license.html)が適用されます。  
-しかしながら、Boostライブラリ自身は`The Boost Software License 1.0`ですが、このプロジェクトの全てのコードは`MIT ライセンス`です。  
+ただし、Boostライブラリ自身は`The Boost Software License 1.0`ですが、このプロジェクトの全てのコードは`MIT ライセンス`です。  
 
 ### 素材
 - Icon-Image<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/win-vind-icon.png?raw=true" width="32" height="32">  
