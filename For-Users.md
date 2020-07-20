@@ -1,7 +1,7 @@
-Thank you for visiting this pages!!!!  
+Thank you for visiting these pages!!!!  
   
 If you read this, you would be a Vim specialist or accustomed to Vim.  
-Therefore, I want to explain only about some differences between `win-vind` and Vim.  
+Therefore, I want to explain only some differences between `win-vind` and Vim.  
 
 Should you have any questions, please send message to me.  
 
@@ -21,23 +21,23 @@ Should you have any questions, please send message to me.
 ## Overview
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/mode_overview.jpg?raw=true" width=700 title="Mode Overview">
 
-`win-vind` has plenty of hot keys and commands, but they is based on the original Vim. Some little differences are that its mode has two layers and its unique functions for GUI. Concretely, they are `GUI Mode` and `Editor Mode`.
+`win-vind` has plenty of hotkeys and commands, but they are based on the original Vim. Some little differences are that its mode has two layers and its unique functions for GUI. Concretely, they are `GUI Mode` and `Editor Mode`.
 
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/GUIandEditor.jpg?raw=true">
 
 
 ### GUI Mode
-This is default mode after starting `win-vind`. The target is the mouse cursor. For instance, if you input `h`, moves it to left.  However, it doses not have a concept called rows and columns, so I implemented a wealth of alternative functions.  
+This is default mode after starting `win-vind`. The target is the mouse cursor. For instance, if you input `h`, moves it to left.  However, it does not have a concept called rows and columns, so I implemented a wealth of alternative functions.  
 <br>
 
 ### Editor Mode
-It enable to emulate Vim when use general text editors, for instance, `notepad.exe` or `Microsoft Office Word`. The target is each caret of text controls. In other words, you can operate a text editor that mainly control by a mouse with key binds of the original Vim.
+It enables to emulate Vim when using general text editors, for instance, `notepad.exe` or `Microsoft Office Word`. The target is each caret of text controls. In other words, you can operate a text editor that mainly control by a mouse with key binds of the original Vim.
 <br>
 <br>
 
 ## Core System  
 - `F8 + F9` is safe forced termination.  
-- **win-vind** cannot operate some windows given high rank authorization than itself. For example, if you start Task Manager having highest authorization and select its window, you cannot move, click or scroll the mouse cursor by **win-vind**. If you want to operate all windows, I recommend to give **win-vind** the administrator authorization. (Please use **Task Scheduler**.)  
+- **win-vind** cannot operate some windows given high-rank authorization than itself. For example, if you start Task Manager having the highest authorization and select its window, you cannot move, click or scroll the mouse cursor by **win-vind**. If you want to operate all windows, I recommend giving **win-vind** the administrator authorization. (Please use **Task Scheduler**.)  
 
 <br>  
 
@@ -49,7 +49,7 @@ It enable to emulate Vim when use general text editors, for instance, `notepad.e
 - `|` means `or`.   
 - distinguished between upper and lowercase letters. For example, `a` means `a`, `A` does `Shift+a`.
 
-You could view full bind lists at `Preferences/Bind Lists` in system tray.   
+You could view full bind lists at `Preferences/Bind Lists` in the system tray.   
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/bind_lits.jpg?raw=true" width=600>  
 
 <details><summary>GUI KeyBind</summary>
@@ -106,36 +106,36 @@ This makes key coordinates on keyboard project coordinates of the desktop.
 
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/Jump2Any-image.png?raw=true" width="512">
 
-For example, it maps `Space` key to lower center.  
+For example, it maps `Space` key to the lower center.  
 Thus, if you type `f->RCtrl`, jump mouse cursor to lower right.  
 
 Function is called by `f->*` or `F->*`. `*` is optional a key registered to `.kmp`.  
-You are able to choice keyboard type at `Preferences/Settings/Common/Keyboard Type`.  
+You are able to choose keyboard type at `Preferences/Settings/Common/Keyboard Type`.  
 
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/kb_type.jpg?raw=true">
 
-It is loaded each `.kmp` according to a choice, as following.  
+It is loaded each `.kmp` according to a choice, as follows.  
 |Item|loaded file name|
 |---|---|
 |JP(106/109)|JP.kmp|
 |US(101/102)|US.kmp|
 |Custom|custom.kmp|
 
-However, keyboard map is very hardware-dependent.  
+However, the keyboard map is very hardware-dependent.  
 If you don't like default keyboard mapping, can make optimized `custom.kmp`.  
-Rules of `kmp` is as following.  
-- the deliminator is space.
-- Please write a pair per a line.
+Rules of `kmp` are as follows.  
+- the delimiter is space.
+- Please write a pair per line.
 - syntax is  
 ```
  [Xposition]    [Yposition]    [KeyCode]  
 ```  
-`Xposition` and `Yposition` are positive value. Also, Left Upper is (0, 0) and Max value of X means right end, Y does bottom.  
+`Xposition` and `Yposition` are positive values. Also, Left Upper is (0, 0) and Max value of X means right-end, Y does bottom.  
 `KeyCode` is ASCII Code or KMP Key Code.  
 
-**It is not supported `Fn` Key**. In addition, **Toggle Key** for example, `CapsLock` or `NumLock`, is sometimes ignored because kept the push-down-state of key by hardware according to a product.
+**It is not supported `Fn` Key**. In addition, **Toggle Key** for example, `CapsLock` or `NumLock`, is sometimes ignored because kept the push-down-state of the key by hardware according to a product.
 
-If you use installer, setting file is created `~/.win-vind`, use zip, `config`.  
+If you use an installer, setting file is created `~/.win-vind`, use zip, `config`.  
 
 <details><summary>KMP Key Code List</summary>  
 
@@ -184,14 +184,14 @@ It makes cursor jump center of most foreground window.
 
 ### Start Command Prompt  
 Its function is called by typing `:sh` or `:shell`.  
-It start command prompt and is equal to typing `cmd` at Command Prompt.  
+It starts command prompt and is equal to typing `cmd` at Command Prompt.  
 You can change started application by rewriting `shell` in `Preferences/Shortcut Apps`.  
 <img src="https://github.com/pit-ray/pit-ray.github.io/raw/master/win-vind/config_shortapps.jpg?raw=true" width=512>
 <br>
 
 ### Start Any Application
-Its function is called by typing `!*`. `*` is optional command.      
-It starts a registerd application and you can register command to `Preferences/Shortcut Apps`.  
+Its function is called by typing `!*`. `*` is an optional command.      
+It starts a registered application and you can register command to `Preferences/Shortcut Apps`.  
 
 If you register `notepad.exe` as `notepad`, could launch it by typing `:!notepad` like below.
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/cmd-demo.gif?raw=true">  
@@ -202,11 +202,11 @@ Its function is called by `:mkdir C://FULLPATH/DIRNAME` or `:mkdir DIRNAME`.
 The latter's path is directory opening by `explorer.exe`.  
 
 ## Options  
-There are settings at at `Preferences/Options` in system tray.  
+There are settings at `Preferences/Options` in the system tray.  
 
 ### AutotrackPopup  
-For example, if popuped `Are you sure you want to move this file to the Recycle Bin?`, it automatically move cursor to popup.  
+For example, if shown `Are you sure you want to move this file to the Recycle Bin?`, it automatically moves the cursor to popup.  
 <br>  
 
 ### DisplayCommand  
-It make inputed `:` command to display on screen.  
+It makes input `:` command to display on the screen.  
