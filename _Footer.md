@@ -12,4 +12,4 @@ It is included a resource of [icon-rainbow.com](https://icon-rainbow.com/), its 
 
 ## Author
 - pit-ray  
-  You can send message to me, by e-mail(`contact(at)pit-ray.com`), <a href="https://github.com/pit-ray/win-vind/issues">Issues of this GitHub</a>, <a href="https://www.pit-ray.com/contact">my blog contact page in Japanese</a>, Twitter(`@pitxray`)
+  You can send message to me, by e-mail(`pit-ray(at)outlook.com`), <a href="https://github.com/pit-ray/win-vind/issues">Issues of this GitHub</a>, <a href="https://www.pit-ray.com/contact">my blog contact page in Japanese</a>, Twitter(`@pitxray`)
