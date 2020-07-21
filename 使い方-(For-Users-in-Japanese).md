@@ -32,14 +32,14 @@ Thank you for visiting this pages!!!!
 <br>
 
 ## 概要  
-<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/mode_overview.jpg?raw=true" width=700 title="Mode Overview">  
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/mode_overview_2.jpg?raw=true" width=700 title="Mode Overview">  
 
 <br>  
 <br>  
 
 `win-vind`は、本家Vimに基づいて、多くのホットキーとコマンドをサポートしています。大きく違う点は、モードが2層から構成されることと、GUI操作のための独自の機能を実装していることです。具体的には、`GUIモード`と`Editorモード`です。  
 
-<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/GUIandEditor.jpg?raw=true">  
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/GUIandEditor.jpg?raw=true" width=700>  
 
 ### GUIモード  
 `win-vind`起動後のデフォルトモードです。操作対象はマウスカーソルで、`h`を押せばカーソルが左へ動きます。ただし、マウスカーソルには行や列といった概念が無いため、代わりの機能を沢山用意しました。  
