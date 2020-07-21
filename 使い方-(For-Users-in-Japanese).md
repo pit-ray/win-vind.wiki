@@ -12,7 +12,16 @@ Thank you for visiting this pages!!!!
 |Windows 10|1909|  
 <br>  
 
-## 最新バージョン (v1.2.0β)  
+## ダウンロード
+### 最新バージョン  
+|種類|URL|
+|---|---|
+|インストーラ|<a href="https://github.com/pit-ray/win-vind/blob/master/bin/setup_win-vind_1.2.0_beta.exe">ダウンロード</a>|
+|Zip|<a href="https://github.com/pit-ray/win-vind/tree/master/bin/win-vind">ダウンロード</a>|
+
+最新バージョンの更新ログは<a href="https://github.com/pit-ray/win-vind/blob/master/latest_log.md">latest_log.md</a>を参照してください。  
+
+### 安定バージョン (v1.2.0β)  
 |種類|URL|
 |---|---|
 |インストーラ|<a href="https://github.com/pit-ray/win-vind/releases/download/v1.2.0-beta/setup_win-vind_1.2.0_beta.exe">ダウンロード</a>|
