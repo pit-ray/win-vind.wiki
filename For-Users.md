@@ -19,6 +19,8 @@ Should you have any questions, please send message to me.
 |Zip|<a href="https://github.com/pit-ray/win-vind/tree/master/bin/win-vind">Download</a>|
 <br>
 
+Please refer to <a href="https://github.com/pit-ray/win-vind/blob/master/latest_log.md">latest_log.md</a>.
+
 ### Stable Version (v1.2.0β)  
 |Type|URL|
 |---|---|
