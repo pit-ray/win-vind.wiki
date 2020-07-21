@@ -6,7 +6,7 @@ However, Boost libraries itself is `The Boost Software License 1.0`, all this pr
 
 ### Resource
 - Icon-Image<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/win-vind-icon.png?raw=true" width="32" height="32">  
-You can use freely this image in relation to win-vind. (For example, you enable to write an article on your website.)  
+You are able to use freely this image in relation to win-vind. (For example, you enable to write an article on your website.)  
 You can get a source-image from <a href="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/win-vind-icon.png">pit-ray.github.io/win-vind-icon.png</a>  
 It is included a resource of [icon-rainbow.com](https://icon-rainbow.com/), its license is free and allow us to custom icon. However, do not register as a legal trademark.
 
