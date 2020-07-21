@@ -72,6 +72,7 @@ Thank you for visiting this pages!!!!
 |---|---|
 |Normalモード|Left(+)ESC \| Right(+)ESC \| Up(+)Esc \| Down(+)Esc \| F9|
 |エディタモード|I|
+|左クリック長押し|v|
 |全選択|V|
 |<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#カーソルをキー配置に従って任意の場所に移動">カーソルをキー配置に従って任意の場所に移動</a>|f \| F|
 |<a href="https://github.com/pit-ray/win-vind/wiki/使い方-(For-Users-in-Japanese)#カーソルをアクティブなウィンドウの中心に移動">カーソルをアクティブなウィンドウの中心に移動</a>|t \| T|
