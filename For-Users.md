@@ -15,7 +15,7 @@ Should you have any questions, please send message to me.
 ### Latest Version
 |Type|URL|
 |---|---|
-|Installer|<a href="https://github.com/pit-ray/win-vind/blob/master/bin/setup_win-vind_1.2.0_beta.exe">Download</a>|
+|Installer|<a href="https://github.com/pit-ray/win-vind/raw/master/bin/setup_win-vind_1.2.0_beta.exe">Download</a>|
 |Zip|<a href="https://github.com/pit-ray/win-vind/tree/master/bin/win-vind">Download</a>|
 <br>
 
