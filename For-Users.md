@@ -11,7 +11,15 @@ Should you have any questions, please send message to me.
 |Windows 10|1909|  
 <br>
 
-## Latest version (v1.2.0β)  
+## Download
+### Latest Version
+|Type|URL|
+|---|---|
+|Installer|<a href="https://github.com/pit-ray/win-vind/blob/master/bin/setup_win-vind_1.2.0_beta.exe">Download</a>|
+|Zip|<a href="https://github.com/pit-ray/win-vind/tree/master/bin/win-vind">Download</a>|
+<br>
+
+### Stable Version (v1.2.0β)  
 |Type|URL|
 |---|---|
 |Installer|<a href="https://github.com/pit-ray/win-vind/releases/download/v1.2.0-beta/setup_win-vind_1.2.0_beta.exe">Download</a>|
