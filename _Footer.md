@@ -1,8 +1,7 @@
 ## License
 ### Project
 This OSS project is provided by `MIT License`.  
-In this code, included Boost Libraries is provided by [`The Boost Software License 1.0`](https://www.boost.org/users/license.html)  
-However, Boost libraries itself is `The Boost Software License 1.0`, all this project codes are `MIT License`.   
+In this code, included Boost Libraries is provided by [`The Boost Software License 1.0`](https://www.boost.org/users/license.html), but win-vind's codes are `MIT License`.   
 
 ### Resource
 - Icon-Image<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/win-vind-icon.png?raw=true" width="32" height="32">  
