@@ -62,7 +62,7 @@ It enables to emulate Vim when using general text editors, for instance, `notepa
 You could view full binding lists at `Preferences/Bind Lists` in the system tray.   
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/bind_lits.jpg?raw=true" width=600>  
 
-<details><summary>GUI KeyBind</summary>
+<details><summary>GUI Key Bindings</summary>
 
 |Functions|binds|
 |---|---|
