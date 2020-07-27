@@ -55,14 +55,14 @@ Thank you for visiting this pages!!!!
 <br>  
 
 
-## キーバインドのリスト  
+## コマンドリスト  
 ### 次のリストの表記法   
 - `[key1](+)[key2]`は、key1とkey2を同時にタイピングすることを表しています。  
 - `[key1]->[key2]`は、key1の次にkey2をタイピングすることを表しています。  
 - `|`は、「または」を表しています。
 - 小文字と大文字は区別されています。例えば、`a`は`a`で、`A`は`Shift+a`ということになります。  
 
-タスクトレイ(システムトレイ)の`設定/バインドリスト`にて、全てのキーバインドを参照できます。  
+タスクトレイ(システムトレイ)の`設定/バインドリスト`にて、全てのキーバインディングを参照できます。  
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/bind_lits_JP.jpg?raw=true" width=600>  
 
 <br> 
