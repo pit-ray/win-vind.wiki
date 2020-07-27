@@ -66,7 +66,7 @@ Thank you for visiting this pages!!!!
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/bind_lits_JP.jpg?raw=true" width=600>  
 
 <br> 
-<details><summary>GUI キーバインド</summary>
+<details><summary>GUI キーバインディング</summary>
 
 |機能名|バインドされているキー|
 |---|---|
