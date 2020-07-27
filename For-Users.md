@@ -52,14 +52,14 @@ It enables to emulate Vim when using general text editors, for instance, `notepa
 <br>  
 
 
-## Key Bind List
+## Key Binding List
 ### Rules of following list
 - `[key1](+)[key2]` means typing key1 and key2 with same timing.
 - `[key1]->[key2]` means typing key2 after key1.  
 - `|` means `or`.   
 - distinguished between upper and lowercase letters. For example, `a` means `a`, `A` does `Shift+a`.
 
-You could view full bind lists at `Preferences/Bind Lists` in the system tray.   
+You could view full binding lists at `Preferences/Bind Lists` in the system tray.   
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/bind_lits.jpg?raw=true" width=600>  
 
 <details><summary>GUI KeyBind</summary>
