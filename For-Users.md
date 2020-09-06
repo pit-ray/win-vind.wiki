@@ -12,28 +12,19 @@ Should you have any questions, please send message to me.
 <br>
 
 ## Download
-### Latest Version
+### Latest Version (v2.0.0)  
 |Type|URL|
 |---|---|
-|Installer|<a href="https://github.com/pit-ray/win-vind/blob/master/bin/setup_win-vind_1.2.0_beta.exe">Download</a>|
-|Zip|<a href="https://github.com/pit-ray/win-vind/tree/master/bin/win-vind">Download</a>|
-<br>
-
-Please refer to <a href="https://github.com/pit-ray/win-vind/blob/master/latest_log.md">latest_log.md</a>.
-
-### Stable Version (v1.2.0β)  
-|Type|URL|
-|---|---|
-|Installer|<a href="https://github.com/pit-ray/win-vind/releases/download/v1.2.0-beta/setup_win-vind_1.2.0_beta.exe">Download</a>|
-|Zip|<a href="https://github.com/pit-ray/win-vind/releases/download/v1.2.0-beta/win-vind_1.2.0_beta.zip">Download</a>|
+|Installer|<a href="https://github.com/pit-ray/win-vind/releases/download/v2.0.0/setup_win-vind_2.0.0.exe">Download</a>|
+|Zip|<a href="https://github.com/pit-ray/win-vind/releases/download/v2.0.0/win-vind_2.0.0.zip">Download</a>|
 <br>
 
 ## Overview
-<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/mode_overview_2.jpg?raw=true" width=700 title="Mode Overview">
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/imgs/mode_overview_2.jpg?raw=true" width=700 title="Mode Overview">
 
 `win-vind` has plenty of hotkeys and commands, but they are based on the original Vim. Some little differences are that its mode has two layers and its unique functions for GUI. Concretely, they are `GUI Mode` and `Editor Mode`.
 
-<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/GUIandEditor.jpg?raw=true" width=700>
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/imgs/GUIandEditor.jpg?raw=true" width=700>
 
 
 ### GUI Mode
@@ -60,7 +51,7 @@ It enables to emulate Vim when using general text editors, for instance, `notepa
 - distinguished between upper and lowercase letters. For example, `a` means `a`, `A` does `Shift+a`.
 
 You could view full binding lists at `Preferences/Bind Lists` in the system tray.   
-<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/bind_lits.jpg?raw=true" width=600>  
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/imgs/bind_lits.jpg?raw=true" width=600>  
 
 <details><summary>GUI Key Bindings</summary>
 
@@ -114,7 +105,7 @@ You could view full binding lists at `Preferences/Bind Lists` in the system tray
 ### Jump Cursor to Any by Keyboard Map
 This makes key coordinates on keyboard project coordinates of the desktop.
 
-<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/Jump2Any-image.png?raw=true" width="512">
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/imgs/Jump2Any-image.png?raw=true" width="512">
 
 For example, it maps `Space` key to the lower center.  
 Thus, if you type `f->RCtrl`, jump mouse cursor to lower right.  
@@ -122,7 +113,7 @@ Thus, if you type `f->RCtrl`, jump mouse cursor to lower right.
 Function is called by `f->*` or `F->*`. `*` is optional a key registered to `.kmp`.  
 You are able to choose keyboard type at `Preferences/Settings/Common/Keyboard Type`.  
 
-<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/kb_type.jpg?raw=true">
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/imgs/kb_type.jpg?raw=true">
 
 It is loaded each `.kmp` according to a choice, as follows.  
 |Item|loaded file name|
@@ -196,7 +187,7 @@ It makes cursor jump center of most foreground window.
 Its function is called by typing `:sh` or `:shell`.  
 It starts command prompt and is equal to typing `cmd` at Command Prompt.  
 You can change started application by rewriting `shell` in `Preferences/Shortcut Apps`.  
-<img src="https://github.com/pit-ray/pit-ray.github.io/raw/master/win-vind/config_shortapps.jpg?raw=true" width=512>
+<img src="https://github.com/pit-ray/pit-ray.github.io/raw/master/win-vind/imgs/config_shortapps.jpg?raw=true" width=512>
 <br>
 
 ### Start Any Application
@@ -204,7 +195,7 @@ Its function is called by typing `!*`. `*` is an optional command.
 It starts a registered application and you can register command to `Preferences/Shortcut Apps`.  
 
 If you register `notepad.exe` as `notepad`, could launch it by typing `:!notepad` like below.
-<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/cmd-demo.gif?raw=true">  
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/imgs/cmd-demo.gif?raw=true">  
 <br>
 
 ### Make Directory
