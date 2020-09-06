@@ -1,6 +1,6 @@
-# win-vind (Getting Ready Now)  
+# win-vind
 <div align="center">
-<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/win-vind-icon.png?raw=true" width="256" height="256">
+<img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/imgs/win-vind-icon.png?raw=true" width="256" height="256">
 </div>
 
 Welcome to the win-vind wiki!
