@@ -12,11 +12,11 @@ Should you have any questions, please send message to me.
 <br>
 
 ## Download
-### Latest Version (v2.0.0)  
+### Latest Version (v2.1.0)  
 |Type|URL|
 |---|---|
-|Installer|<a href="https://github.com/pit-ray/win-vind/releases/download/v2.0.0/setup_win-vind_2.0.0.exe">Download</a>|
-|Zip|<a href="https://github.com/pit-ray/win-vind/releases/download/v2.0.0/win-vind_2.0.0.zip">Download</a>|
+|Installer|<a href="https://github.com/pit-ray/win-vind/releases/download/v2.1.0/setup_win-vind_2.1.0.exe">Download</a>|
+|Zip|<a href="https://github.com/pit-ray/win-vind/releases/download/v2.1.0/win-vind_2.1.0.zip">Download</a>|
 <br>
 
 ## Overview
