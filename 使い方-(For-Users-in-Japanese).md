@@ -1,3 +1,6 @@
+# Moved to [GitHub Pages](https://pit-ray.github.io/win-vind/)
+
+
 Thank you for visiting this pages!!!!  
 
 このページにお越しいただいた方は、重度のVimmerかと思います。  
