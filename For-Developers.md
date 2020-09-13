@@ -1,3 +1,5 @@
+# Moved to [GitHub Pages](https://pit-ray.github.io/win-vind/)
+
 ## Build instructions  
 
 ### How to build Project  
