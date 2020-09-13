@@ -1,3 +1,6 @@
+
+# Moved to [GitHub Pages](https://pit-ray.github.io/win-vind/)
+
 # win-vind
 <div align="center">
 <img src="https://github.com/pit-ray/pit-ray.github.io/blob/master/win-vind/imgs/win-vind-icon.png?raw=true" width="256" height="256">
