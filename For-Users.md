@@ -1,3 +1,5 @@
+# Moved to [GitHub Pages](https://pit-ray.github.io/win-vind/)
+
 Thank you for visiting these pages!!!!  
   
 If you read this, you would be a Vim specialist or accustomed to Vim.  
