@@ -1,3 +1,5 @@
+# [GitHub Pages](https://pit-ray.github.io/win-vind/)に移動しました
+
 ## ビルド方法  
 ### プロジェクトのビルド  
 **このプロジェクトは、`<mutex>`を使用しています。** したがって、`<mutex>`を含んでいないMinGWを利用する場合、ビルドが失敗します。その場合、`<mutex>`を含んだMinGWをインストールすることをお勧めします。(MinGWのインストーラの**Thread**項目で`posix`を選択)
