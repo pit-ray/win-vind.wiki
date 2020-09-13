@@ -1,4 +1,4 @@
-# Moved to [GitHub Pages](https://pit-ray.github.io/win-vind/)
+# [GitHub Pages](https://pit-ray.github.io/win-vind/)に移動しました
 
 
 Thank you for visiting this pages!!!!  
